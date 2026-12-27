@@ -1,0 +1,83 @@
+{
+  "version": "1.0",
+  "legal_references": {
+    "tt_32_2018": {
+      "title": "Thông tư số 32/2018/TT-BGDĐT ngày 26/12/2018",
+      "description": "Chương trình giáo dục phổ thông môn Ngữ văn (ban hành kèm TT 32/2018/TT-BGDĐT, cập nhật chuẩn YCCĐ lớp 10, tr. 60–61).",
+      "citation": "Bộ GDĐT (2018), tr. 60–61"
+    },
+    "cv_5512": {
+      "title": "Công văn số 5512/BGDĐT-GDTrH ngày 18/12/2020",
+      "description": "Hướng dẫn xây dựng và tổ chức thực hiện kế hoạch giáo dục của nhà trường (Phụ lục IV: Khung kế hoạch bài dạy).",
+      "key_requirements": [
+        "Cấu trúc 3 phần lớn: I. Mục tiêu (Kiến thức, Năng lực, Phẩm chất); II. Thiết bị dạy học và học liệu; III. Tiến trình dạy học.",
+        "Phần III gồm 4 hoạt động: HĐ 1 Mở đầu/Xác định vấn đề; HĐ 2 Hình thành kiến thức mới; HĐ 3 Luyện tập; HĐ 4 Vận dụng.",
+        "Mỗi hoạt động có đủ 4 tiểu mục: a) Mục tiêu; b) Nội dung; c) Sản phẩm; d) Tổ chức thực hiện (4 bước: Chuyển giao nhiệm vụ; Thực hiện nhiệm vụ; Báo cáo và thảo luận; Kết luận và nhận định)."
+      ]
+    },
+    "cv_3175": {
+      "title": "Công văn số 3175/BGDĐT-GDTrH ngày 21/7/2022",
+      "description": "Hướng dẫn đổi mới phương pháp dạy học và kiểm tra, đánh giá môn Ngữ văn ở trường phổ thông.",
+      "key_requirements": [
+        "Không lấy việc bình giảng, đọc chép, áp đặt cảm nhận của giáo viên thay thế cho quá trình đọc hiểu trực tiếp của học sinh.",
+        "Tổ chức dạy học theo đặc trưng thể loại văn bản; phát huy năng lực tự học, thảo luận và phản biện của học sinh.",
+        "Đổi mới kiểm tra, đánh giá dựa trên sản phẩm học tập thực chất, khắc phục tình trạng học thuộc văn mẫu."
+      ]
+    }
+  },
+  "bloom_taxonomy": [
+    { "level": "1. Nhớ", "verbs": ["nhận biết", "kể tên", "liệt kê", "nêu", "xác định"] },
+    { "level": "2. Hiểu", "verbs": ["tóm tắt", "giải thích", "diễn giải", "mô tả", "phân loại"] },
+    { "level": "3. Vận dụng", "verbs": ["vận dụng", "minh họa", "thực hành", "trình bày", "kết nối"] },
+    { "level": "4. Phân tích", "verbs": ["phân tích", "so sánh", "đối chiếu", "lí giải", "phát hiện"] },
+    { "level": "5. Đánh giá", "verbs": ["đánh giá", "nhận xét", "phản biện", "chứng minh", "bình luận"] },
+    { "level": "6. Sáng tạo", "verbs": ["thiết kế", "sáng tác", "xây dựng", "đề xuất", "tạo lập"] }
+  ],
+  "rubric": [
+    { "code": "TC1", "name": "Xác định mục tiêu bài dạy", "desc": "Bám sát YCCĐ (TT 32/2018), phân biệt Kiến thức – Năng lực – Phẩm chất, động từ đo lường được." },
+    { "code": "TC2", "name": "Lựa chọn & chuẩn bị thiết bị, học liệu", "desc": "Phù hợp mục tiêu và đặc điểm học sinh, bảo đảm chính xác nguồn gốc và bản quyền." },
+    { "code": "TC3", "name": "Thiết kế tiến trình 4 hoạt động dạy học", "desc": "Đầy đủ 4 hoạt động và 4 mục a, b, c, d (4 bước) theo Phụ lục IV CV 5512." },
+    { "code": "TC4", "name": "Vận dụng phương pháp & kỹ thuật dạy học tích cực", "desc": "Phù hợp đặc trưng thể loại Ngữ văn theo CV 3175, không bình giảng áp đặt." },
+    { "code": "TC5", "name": "Kiểm tra, đánh giá sản phẩm học tập", "desc": "Sản phẩm rõ ràng, gắn với công cụ đánh giá cụ thể (phiếu học tập, rubric, bảng kiểm), tránh văn mẫu." },
+    { "code": "TC6", "name": "Tính chính xác chuyên môn & tích hợp công nghệ (TPACK)", "desc": "Chính xác kiến thức Ngữ văn, khai thác học liệu số/AI đúng chuẩn sư phạm và đạo đức học thuật." }
+  ],
+  "lessons": [
+    {
+      "id": "nv10-than-tru-troi",
+      "subject": "Ngữ văn",
+      "grade": "10",
+      "title": "Đọc hiểu văn bản truyện thần thoại: Thần Trụ Trời",
+      "periods": 2,
+      "sources": [
+        "Thông tư 32/2018/TT-BGDĐT (Ngữ văn 10, tr. 60–61)",
+        "Công văn 5512/BGDĐT-GDTrH (Phụ lục IV)",
+        "Công văn 3175/BGDĐT-GDTrH"
+      ],
+      "yccd": {
+        "noi_dung": [
+          "Biết nhận xét nội dung bao quát của văn bản; biết phân tích các chi tiết tiêu biểu, đề tài, câu chuyện, nhân vật và mối quan hệ của chúng trong tính chỉnh thể của tác phẩm.",
+          "Phân tích và đánh giá được chủ đề, tư tưởng, thông điệp mà văn bản muốn gửi đến người đọc thông qua hình thức nghệ thuật của văn bản; phân tích được một số căn cứ để xác định chủ đề.",
+          "Phân tích và đánh giá được tình cảm, cảm xúc, cảm hứng chủ đạo thể hiện qua văn bản; phát hiện được các giá trị đạo đức, văn hóa từ văn bản."
+        ],
+        "hinh_thuc": [
+          "Nhận biết và phân tích được một số yếu tố của truyện thần thoại như: không gian (vũ trụ sơ khai), thời gian (cổ sơ, phiếm chỉ), cốt truyện (chuỗi sự kiện tạo lập trời đất), nhân vật (Thần Trụ Trời với vóc dáng và hành động kì vĩ), lời người kể chuyện và lời nhân vật."
+        ],
+        "lien_he": [
+          "Liên hệ để thấy được một số điểm gần gũi về nội dung giữa các tác phẩm thần thoại suy nguyên thuộc các nền văn hóa khác nhau.",
+          "Nêu được ý nghĩa của tác phẩm đối với quan niệm, cách nhìn, cách nghĩ của người đọc; thể hiện được cảm xúc và sự đánh giá của cá nhân."
+        ]
+      },
+      "cv3175_guidelines": [
+        "Tổ chức cho học sinh tự đọc văn bản Thần Trụ Trời, tìm dẫn chứng về không gian, thời gian, cốt truyện và hành động nhân vật trước khi khái quát đặc trưng thần thoại.",
+        "Tránh bình giảng áp đặt hoặc cho học sinh chép sẵn bài phân tích mẫu; thiết kế phiếu học tập và bảng kiểm tiêu chí đánh giá sản phẩm thảo luận.",
+        "Khuyến khích học sinh liên hệ nhận thức của người Việt cổ về nguồn gốc vũ trụ với các truyện thần thoại khác (như Nữ Oa vá trời, Prô-mê-tê) hoặc thực tiễn hiện nay."
+      ],
+      "sample_materials": [
+        "Văn bản Thần Trụ Trời (SGK Ngữ văn 10 – Bộ Kết nối tri thức với cuộc sống hoặc Chân trời sáng tạo, đối chiếu bản in chính thức)",
+        "Phiếu học tập số 1: Khám phá yếu tố không gian, thời gian, cốt truyện và nhân vật Thần Trụ Trời",
+        "Bảng kiểm / Rubric đánh giá sản phẩm thảo luận nhóm và đoạn văn luyện tập"
+      ],
+      "copyright_notice": "Sinh viên phải ghi rõ bộ SGK đang sử dụng, kiểm chứng trích dẫn nguyên văn và tuân thủ bản quyền đối với mọi hình ảnh, video hoặc học liệu số bổ sung."
+    }
+  ]
+}

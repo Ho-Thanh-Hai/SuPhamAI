@@ -1,0 +1,9 @@
+node_modules/
+.env
+data/app.db
+data/app.db-wal
+data/app.db-shm
+data/test-app.db
+data/test-app.db-wal
+data/test-app.db-shm
+*.log
