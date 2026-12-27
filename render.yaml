@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: supham-ai
+    runtime: node
+    plan: free
+    branch: main
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 22.14.0
+      - key: COOKIE_SECURE
+        value: "true"
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash-lite
+      - key: RETENTION_MONTHS
+        value: "12"
+      - key: GOOGLE_CLIENT_ID
+        value: 705480171030-bggfir6h8gjaepfl2caut00a41h3s1id.apps.googleusercontent.com
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: SESSION_SECRET
+        sync: false
